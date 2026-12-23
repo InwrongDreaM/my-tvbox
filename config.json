@@ -1,6 +1,7 @@
 
 {
-  "name": "My TVBox",
-  "version": "1.0",
-  "description": "My personal TVBox configuration"
+  "sites": [],
+  "parses": [],
+  "lives": [],
+  "rules": []
 }
